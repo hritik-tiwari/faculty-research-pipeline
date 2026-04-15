@@ -1,0 +1,24 @@
+{
+  "full_name": "Your Name",
+  "program": "Master's student at Purdue University, West Lafayette",
+  "graduation_timeline": "expected graduation in 2027",
+  "preferred_sender_email": "your_email@purdue.edu",
+  "looking_for": "summer research assistant position",
+  "research_interests": [
+    "artificial intelligence",
+    "machine learning",
+    "natural language processing",
+    "data science"
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "statistics",
+    "machine learning"
+  ],
+  "projects": [
+    "Built data and AI projects involving modeling, experimentation, and automation."
+  ],
+  "attachments_note": "I can share my resume, transcript, and GitHub projects if helpful.",
+  "closing": "Thank you for your time and consideration."
+}

@@ -1,0 +1,21 @@
+[project]
+name = "faculty-research-pipeline"
+version = "0.1.0"
+description = "A reusable pipeline for scraping faculty directories, ranking researchers by profile fit, and preparing outreach review artifacts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4",
+  "openpyxl",
+  "pypdf",
+]
+
+[tool.setuptools]
+py-modules = [
+  "project_config",
+  "scrape_purdue_faculty",
+  "rank_faculty",
+  "generate_email_drafts",
+  "build_outreach_dashboard",
+  "select_top_outreach",
+]
